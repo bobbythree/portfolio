@@ -1,6 +1,6 @@
 <script>
   import Typewriter from 'svelte-typewriter';
-  export let subHeading; 
+  let { subHeading } = $props();
 </script>
 
 <Typewriter mode=scramble scrambleDuration=2000>

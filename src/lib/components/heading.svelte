@@ -1,6 +1,6 @@
 <script>
   import Typewriter from 'svelte-typewriter';
-  export let heading;    
+  let { heading } = $props();
 </script>
 
 <Typewriter interval=60>

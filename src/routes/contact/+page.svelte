@@ -1,5 +1,5 @@
 <script>
-  import Heading from "$lib/components/heading.svelte";
+  import Heading from "#lib/components/heading.svelte";
 
   const logos = [
     '<i class="fa-solid fa-envelope fa-xl"></i>',

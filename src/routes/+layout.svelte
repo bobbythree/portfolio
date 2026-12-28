@@ -1,5 +1,7 @@
 <script>
   import '../app.css'
+
+  let { children } = $props();
 </script>
 
 <nav id="nav-bar">
@@ -13,7 +15,7 @@
   </div>  
 </nav>
 
-<slot></slot>
+{@render children()}
 
 <style>
 

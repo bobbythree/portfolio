@@ -1,6 +1,6 @@
 <script>
-  import Heading from "$lib/components/heading.svelte";
-  import SubHeading from "$lib/components/subHeading.svelte";
+  import Heading from "#lib/components/heading.svelte";
+  import SubHeading from "#lib/components/subHeading.svelte";
 
   import { onMount } from "svelte";
   let canvas;
