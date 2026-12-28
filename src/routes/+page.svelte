@@ -55,41 +55,43 @@
     <div id="bio">
       <div id="p-div">
         <p>
-          <span class="bio-heading">$_WHOAMI:</span>
+          <span class="bio-heading">ABOUT ME:</span>
           <br />
-          I'm a freelance developer passionate about creating engaging and functional
-          <span>Web Applications</span>. I love building intuitive user
-          interfaces, robust back-end systems, and bringing unique ideas to
-          life. While my primary focus is on web development, my experience with
-          <span>Linux Administration and Infrastructure</span> allows me to approach
-          problems with a diverse set of tools.
+          I’m a full-stack software engineer who builds web applications for businesses
+          that have outgrown the tools available to them. When existing platforms
+          only solve part of the problem—or force a team into workarounds, duplicated
+          effort, and disconnected systems—I design software around the business
+          itself: its processes, priorities, people, and future direction.
         </p>
-        <br />
         <p>
-          <span class="bio-heading">$_MY_TECH_STACK:</span>
+          <span class="bio-heading">WHAT I BUILD:</span>
           <br />
-          <span>Languages:</span>: JavaScript, TypeScript, Python, Bash, SQL
+          <span>•</span> Custom business management platforms
           <br />
-          <span>Frontend technologies:</span> React, Svelte, Canvas API,
-          TailwindCSS<br />
-          <span>Backend Technologies:</span> Node.js, Express.js, MySQL, SQLite,
-          Flask
+          <span>•</span> Internal dashboards and administrative tools
           <br />
-          <span>DevOps/Infra:</span> Git, Github, Docker/Podman, AWS, Terraform,
-          VirtualBox
+          <span>•</span> REST APIs and backend services
+          <br />
+          <span>•</span> Client portals and authentication systems
+          <br />
+          <span>•</span> Linux-based deployment and cloud infrastructure
+          <br />
+          <span>•</span> Automation and workflow tools
         </p>
-        <br />
         <p>
-          <span class="bio-heading">$_SKILLS:</span>
+          <span class="bio-heading">HOW I WORK:</span>
           <br />
-          <span>Frontend:</span> Web Apps, Animations, Responsive Design,
-          Frameworks and Libraries
+          <span>•</span>
           <br />
-          <span>Backend:</span> Database management, RESTful APIs, ORMs and raw
-          SQL
+          <span>•</span>
           <br />
-          <span>Linux:</span> Debian and RHEL based Distros, User & Group mgmt, Storage
-          & File System mgmt, Networking (TCP/IP, DNS), Security(PKI, SSL, Firewall)
+          <span>•</span>
+          <br />
+          <span>•</span>
+          <br />
+          <span>•</span>
+          <br />
+          <span>•</span>
         </p>
       </div>
     </div>
